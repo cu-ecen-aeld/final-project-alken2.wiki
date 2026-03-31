@@ -10,7 +10,7 @@ The main hardware and software components utilized are the following:
 - ALSA Audio Library
 - As a stretch goal, a custom GPIO driver that maps gamepad buttons to keyboard keys
 
-![AESD Final Project Block Diagram](AESD_Final_Project_Block_Diagram.png)
+![AESD Final Project Block Diagram](https://github.com/cu-ecen-aeld/final-project-alken2/blob/main/assets/AESD_Final_Project_Block_Diagram.png)
 
 # Target Build System
 Buildroot is selected as the target build system.
