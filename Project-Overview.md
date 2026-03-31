@@ -40,4 +40,4 @@ It may not be necessary, but there is also a personal fork of TIC-80 in case cha
 Solo project by Kenneth Alcineus - [@alken2](https://github.com/alken2)
 
 # Schedule Page
-(See Projects Dashboard)[https://github.com/cu-ecen-aeld/final-project-alken2/projects]
+[See Projects Dashboard](https://github.com/cu-ecen-aeld/final-project-alken2/projects)
