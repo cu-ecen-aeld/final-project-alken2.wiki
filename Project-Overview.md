@@ -20,7 +20,7 @@ The Raspberry Pi 3 Model B+ is selected as the hardware platform, which I have c
 
 # Open Source Projects Used
 - [TIC-80 Fantasy Computer](https://github.com/nesbox/TIC-80)
-- [Custom ST7789 Library for Raspberry Pi](https://github.com/gavinlyonsrepo/ST7789_TFT_RPI) *Note: this library may serve as an inspiration for a personalized ST7789 library instead of the end result*
+- [Custom ST7789 Library for Raspberry Pi](https://github.com/gavinlyonsrepo/ST7789_TFT_RPI) *Note: this library may serve as a reference for a personalized ST7789 library instead of the end result*
 - [ALSA Audio Library](https://github.com/alsa-project/alsa-lib)
 
 # Previously Discussed Content
