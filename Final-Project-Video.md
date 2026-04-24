@@ -11,7 +11,7 @@ The video demonstrates:
 - The functionality of the ST7789 LCD
 - The TIC-80 program installed in /usr/bin
 
-# Challenges
+## Challenges
 
 My most difficult challenges when implementing this project were:
 
@@ -19,7 +19,7 @@ My most difficult challenges when implementing this project were:
 - Selecting the right combination of ST7789 driver, device tree overlay, and device tree values in relation to Buildroot kernel
 - Resolving conflict between TIC-80's vendor shared libraries and Buildroot packages, i.e. SDL2
 
-# Lessons Learned
+## Lessons Learned
 
 The most important topics I learned from this project were:
 
