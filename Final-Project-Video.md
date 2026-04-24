@@ -4,7 +4,7 @@ This page details the result and footage of the TIC-80 Game Console AESD Final P
 
 # Video Outline
 
-See <TODO: insert link to video>
+See video: *Currently Uploading*
 
 The video demonstrates:
 
