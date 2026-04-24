@@ -4,7 +4,7 @@ This page details the result and footage of the TIC-80 Game Console AESD Final P
 
 # Video Outline
 
-See video: *Currently Uploading*
+See video: https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/keal1743_colorado_edu/IQDVGpnSRn8LQZCjVAXZ5rMKAfR-1GrgHIzv72rRk4i55gk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vHEiby
 
 The video demonstrates:
 
