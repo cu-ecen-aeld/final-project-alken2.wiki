@@ -30,7 +30,9 @@ This project will involve creating buildroot packages with drivers and APIs that
 The new content will involve the inclusion of embedded hardware concepts such as SPI and GPIO interfacing for user interaction with the system.
 
 # Source Code Organization
-Buildroot will be hosted on this repository
+Buildroot external package configurations will be hosted on this repository
+
+Buildroot itself with the changes I personally made is hosted on the following repository: https://github.com/alken2/buildroot/tree/rpi3-st7789-support
 
 Drivers and APIs will be hosted on the following repository: https://github.com/alken2/AESD-Final-Project-Drivers
 
