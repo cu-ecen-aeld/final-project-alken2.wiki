@@ -5,9 +5,8 @@ The motivation behind this project revolves around my interest in small, digital
 
 The main hardware and software components utilized are the following:
 - Raspberry Pi 3 B+ (as the hardware platform)
-- TIC-80 Bare-Metal Installation
-- ST7789 1.14" 240x135 TN LCD Screen
-- ALSA Audio Library
+- TIC-80 Buildroot Installation
+- ST7789 2" 320x240 TN LCD Screen
 - As a stretch goal, a custom GPIO driver that maps gamepad buttons to keyboard keys
 
 ![AESD Final Project Block Diagram](https://github.com/cu-ecen-aeld/final-project-alken2/blob/main/assets/AESD_Final_Project_Block_Diagram.png)
@@ -20,8 +19,7 @@ The Raspberry Pi 3 Model B+ is selected as the hardware platform, which I have c
 
 # Open Source Projects Used
 - [TIC-80 Fantasy Computer](https://github.com/nesbox/TIC-80)
-- [Custom ST7789 Library for Raspberry Pi](https://github.com/gavinlyonsrepo/ST7789_TFT_RPI) *Note: this library may serve as a reference for a personalized ST7789 library instead of the end result*
-- [ALSA Audio Library](https://github.com/alsa-project/alsa-lib)
+- [Adafruit Hardware Scripts including ST7789 Driver for Raspberry Pi](https://github.com/adafruit/Raspberry-Pi-Installer-Scripts)
 
 # Previously Discussed Content
 This project will involve creating buildroot packages with drivers and APIs that will be included as part of the build system for the project. Also, there may be content surrounding file I/O introduced as the fantasy computer will interact with the storage device to load applications and games.
@@ -35,8 +33,6 @@ Buildroot external package configurations will be hosted on this repository
 Buildroot itself with the changes I personally made is hosted on the following repository: https://github.com/alken2/buildroot/tree/rpi3-st7789-support
 
 Drivers and APIs will be hosted on the following repository: https://github.com/alken2/AESD-Final-Project-Drivers
-
-It may not be necessary, but there is also a personal fork of TIC-80 in case changes may be needed to the bare metal implementation: https://github.com/alken2/TIC-80-AESD-Final-Project/tree/v1.1.2837
 
 # Contributions
 Solo project by Kenneth Alcineus - [@alken2](https://github.com/alken2)
